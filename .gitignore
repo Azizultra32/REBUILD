@@ -1,0 +1,9 @@
+scripts/__pycache__/
+
+# Session transcripts (may contain API keys)
+recovered-conversations-full/
+recovered-conversations-2026-02-28-29/
+mmx-conversations-recovered.md
+logs/
+.autonomous-logs/
+*.log

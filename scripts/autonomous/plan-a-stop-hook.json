@@ -1,0 +1,10 @@
+{
+  "matcher": "",
+  "hooks": [
+    {
+      "type": "prompt",
+      "prompt": "Check the the assistant last message. If it contains the exact string AUTONOMOUS_COMPLETE, respond {\"ok\": true}. Otherwise respond {\"ok\": false, \"reason\": \"Task not complete. Continue working. Do not stop until you output AUTONOMOUS_COMPLETE on its own line.\"}",
+      "timeout": 10
+    }
+  ]
+}
